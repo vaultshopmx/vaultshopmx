@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/vgleoo/**)",
+      "Bash(npx create-next-app@latest vaultshop-web --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --no-eslint --no-git)",
+      "Bash(brew *)"
+    ]
+  }
+}
